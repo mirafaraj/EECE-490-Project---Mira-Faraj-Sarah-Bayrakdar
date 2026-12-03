@@ -1,0 +1,49 @@
+{
+  "complete_model_class": "segmentation_models_pytorch.decoders.unet.model.Unet",
+  "constructor": {
+    "encoder_name": "resnet18",
+    "encoder_weights_at_reconstruction": null,
+    "in_channels": 3,
+    "classes": 7,
+    "decoder_channels_default": [
+      256,
+      128,
+      64,
+      32,
+      16
+    ],
+    "decoder_use_batchnorm_default": true,
+    "activation": null
+  },
+  "encoder_class": "segmentation_models_pytorch.encoders.resnet.ResNetEncoder",
+  "decoder_class": "segmentation_models_pytorch.decoders.unet.decoder.UnetDecoder",
+  "segmentation_head_class": "segmentation_models_pytorch.base.heads.SegmentationHead",
+  "component_parameters": {
+    "encoder": 11176512,
+    "decoder": 3151552,
+    "segmentation_head": 1015
+  },
+  "total_parameters": 14329079,
+  "trainable_parameters": 14329079,
+  "input_layout": "NCHW",
+  "input_channels": 3,
+  "output_classes": [
+    "Background",
+    "Building",
+    "Road",
+    "Water",
+    "Barren",
+    "Forest",
+    "Agriculture"
+  ],
+  "checkpoint_epoch": 32,
+  "checkpoint_validation_miou_saved": 0.5038604736328125,
+  "checkpoint_sha256": "8bb028301cdbc7da1c99b5aab0a1be538ab443127e5569cee8bf6a03dc98571a",
+  "strict_state_dict_load": "<All keys matched successfully>",
+  "library_versions": {
+    "torch": "2.14.1+cpu",
+    "segmentation_models_pytorch": "0.6.0",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0"
+  }
+}

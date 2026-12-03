@@ -1,0 +1,32 @@
+{
+  "model_id": "boehnen/satlens-segformer",
+  "revision": "19cdd879e535d76e7fcbbd1e8b54dac9c1da90d6",
+  "weights_file": "model.safetensors",
+  "weights_bytes": 14891980,
+  "weights_sha256": "68f1c70396d3e1b5a9b752408cadbafa90c655da816564ce7d9646b112392ac0",
+  "parameter_count": 3716457,
+  "num_labels": 9,
+  "labels": ["Background", "Bareland", "Rangeland", "Developed space", "Road", "Tree", "Water", "Agriculture land", "Building"],
+  "processor": {
+    "do_resize": true,
+    "size": {"height": 512, "width": 512},
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [0.485, 0.456, 0.406],
+    "image_std": [0.229, 0.224, 0.225],
+    "do_reduce_labels": false,
+    "resample": 2
+  },
+  "deterministic_smoke_test": {
+    "input": "synthetic 512x512 RGB coordinate gradient; seed 2026",
+    "logits_shape": [1, 9, 512, 512],
+    "class_mask_sha256": "a9edf8be9b26b2c2de08e1baa12db1187fbeca32eed0bcdd184cd774897773ba",
+    "class_counts": [0, 0, 0, 0, 0, 0, 261177, 0, 967]
+  },
+  "observed_discrepancies": [
+    "The model config image_size is 224 while the pinned image processor resizes to 512x512; inference follows the processor and project tile size of 512.",
+    "Upstream label spellings 'Developed space' and 'Agriculture land' are normalized to API labels 'developed' and 'agriculture' without changing class IDs."
+  ]
+}
+

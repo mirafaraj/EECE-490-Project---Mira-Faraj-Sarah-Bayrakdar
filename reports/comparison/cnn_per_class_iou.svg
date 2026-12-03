@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">LoveDA per-class IoU before and after INT8 quantization</title>
+  <desc id="desc">Grouped bars compare PyTorch FP32 and ONNX INT8 IoU for seven LoveDA classes.</desc>
+  <rect width="1100" height="500" fill="#fff"/>
+  <text x="550" y="32" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">LoveDA per-class IoU before and after INT8 PTQ</text>
+  <line x1="75" y1="410" x2="1060" y2="410" stroke="#777"/><line x1="75" y1="70" x2="75" y2="410" stroke="#777"/>
+  <g font-family="Arial" font-size="12" fill="#222">
+    <text x="60" y="414" text-anchor="end">0.0</text><text x="60" y="317" text-anchor="end">0.2</text><text x="60" y="220" text-anchor="end">0.4</text><text x="60" y="123" text-anchor="end">0.6</text>
+    <g stroke="#ddd"><line x1="75" y1="313" x2="1060" y2="313"/><line x1="75" y1="216" x2="1060" y2="216"/><line x1="75" y1="119" x2="1060" y2="119"/></g>
+    <rect x="105" y="155" width="42" height="255" fill="#345995"/><rect x="149" y="159" width="42" height="251" fill="#e76f51"/><text x="148" y="438" text-anchor="middle">Background</text>
+    <rect x="245" y="140" width="42" height="270" fill="#345995"/><rect x="289" y="132" width="42" height="278" fill="#e76f51"/><text x="288" y="438" text-anchor="middle">Building</text>
+    <rect x="385" y="154" width="42" height="256" fill="#345995"/><rect x="429" y="164" width="42" height="246" fill="#e76f51"/><text x="428" y="438" text-anchor="middle">Road</text>
+    <rect x="525" y="101" width="42" height="309" fill="#345995"/><rect x="569" y="140" width="42" height="270" fill="#e76f51"/><text x="568" y="438" text-anchor="middle">Water</text>
+    <rect x="665" y="219" width="42" height="191" fill="#345995"/><rect x="709" y="226" width="42" height="184" fill="#e76f51"/><text x="708" y="438" text-anchor="middle">Barren</text>
+    <rect x="805" y="241" width="42" height="169" fill="#345995"/><rect x="849" y="238" width="42" height="172" fill="#e76f51"/><text x="848" y="438" text-anchor="middle">Forest</text>
+    <rect x="945" y="170" width="42" height="240" fill="#345995"/><rect x="989" y="179" width="42" height="231" fill="#e76f51"/><text x="988" y="438" text-anchor="middle">Agriculture</text>
+  </g>
+  <g font-family="Arial" font-size="12"><rect x="420" y="467" width="14" height="14" fill="#345995"/><text x="440" y="479">PyTorch FP32</text><rect x="560" y="467" width="14" height="14" fill="#e76f51"/><text x="580" y="479">ONNX INT8</text></g>
+</svg>

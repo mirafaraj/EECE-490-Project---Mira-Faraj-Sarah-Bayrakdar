@@ -1,0 +1,12 @@
+experiment,artifact,path,status
+U-Net/ResNet-18,final JSON,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/final_ptq_report.json,created by completed run
+U-Net/ResNet-18,summary CSV,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/evaluation_summary.csv,created by completed run
+U-Net/ResNet-18,per-class CSV,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/per_class_metrics.csv,created by completed run
+U-Net/ResNet-18,PyTorch confusion CSV,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/confusion_pytorch_fp32.csv,created by completed run
+U-Net/ResNet-18,ONNX FP32 confusion CSV,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/confusion_onnx_fp32.csv,created by completed run
+U-Net/ResNet-18,ONNX INT8 confusion CSV,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/confusion_onnx_int8.csv,created by completed run
+U-Net/ResNet-18,latencies CSV,/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1/latencies_ms.csv,created by completed run
+SegFormer,comparison JSON,/content/drive/MyDrive/EECE490/ML project/reports/deployment_colab/full/deployment_comparison.json,created by completed run
+SegFormer,comparison CSV,/content/drive/MyDrive/EECE490/ML project/reports/deployment_colab/full/deployment_comparison.csv,created by completed run
+SegFormer,comparison Markdown,/content/drive/MyDrive/EECE490/ML project/reports/deployment_colab/full/deployment_comparison.md,created by completed run
+SegFormer,experiment log,/content/drive/MyDrive/EECE490/ML project/reports/deployment_colab/full/experiment_log.json,created by completed run

@@ -1,0 +1,15 @@
+model:
+  id: boehnen/satlens-segformer
+  revision: 19cdd879e535d76e7fcbbd1e8b54dac9c1da90d6
+  weights_file: model.safetensors
+  weights_sha256: 68f1c70396d3e1b5a9b752408cadbafa90c655da816564ce7d9646b112392ac0
+  weights_bytes: 14891980
+  num_labels: 9
+inference:
+  tile_size: 512
+  overlap: 96
+  batch_size: 2
+  blend: hann
+  seed: 2026
+  device: cpu
+

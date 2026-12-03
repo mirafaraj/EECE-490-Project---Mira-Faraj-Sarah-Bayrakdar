@@ -208,6 +208,25 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# EECE 490 project data and generated artifacts
+data/
+models/
+outputs/
+runs/
+downloads/
+tmp/
+*.zip
+*.tar
+*.tar.*
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.partial
+
+# Keep final report tables, figures, and selected examples in Git. Full datasets,
+# checkpoints, prediction caches, and runtime outputs are documented externally.
+
 # Ruff stuff:
 .ruff_cache/
 

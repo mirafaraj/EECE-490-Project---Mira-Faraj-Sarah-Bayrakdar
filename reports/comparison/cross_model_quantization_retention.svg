@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Within-model quantization retention comparison</title>
+  <desc id="desc">U-Net ResNet-18 and SegFormer are compared on retained mIoU, size reduction, and speedup using their separate datasets.</desc>
+  <rect width="1100" height="430" fill="#fff"/>
+  <text x="550" y="28" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Within-model quantization behavior</text>
+  <g font-family="Arial" font-size="13" fill="#222">
+    <text x="190" y="62" text-anchor="middle" font-size="16">FP32 mIoU retained</text><line x1="60" y1="330" x2="320" y2="330" stroke="#777"/>
+    <rect x="95" y="89" width="75" height="241" fill="#345995"/><rect x="210" y="108" width="75" height="222" fill="#8f5ba6"/><text x="132" y="82" text-anchor="middle">96.47%</text><text x="247" y="101" text-anchor="middle">88.76%</text>
+    <text x="132" y="355" text-anchor="middle">U-Net</text><text x="247" y="355" text-anchor="middle">SegFormer</text>
+    <text x="550" y="62" text-anchor="middle" font-size="16">Size reduction</text><line x1="420" y1="330" x2="680" y2="330" stroke="#777"/>
+    <rect x="455" y="143" width="75" height="187" fill="#345995"/><rect x="570" y="153" width="75" height="177" fill="#8f5ba6"/><text x="492" y="136" text-anchor="middle">74.73%</text><text x="607" y="146" text-anchor="middle">70.66%</text>
+    <text x="492" y="355" text-anchor="middle">U-Net</text><text x="607" y="355" text-anchor="middle">SegFormer</text>
+    <text x="910" y="62" text-anchor="middle" font-size="16">INT8 speedup vs PyTorch</text><line x1="780" y1="330" x2="1040" y2="330" stroke="#777"/>
+    <rect x="815" y="116" width="75" height="214" fill="#345995"/><rect x="930" y="110" width="75" height="220" fill="#8f5ba6"/><text x="852" y="109" text-anchor="middle">1.71×</text><text x="967" y="103" text-anchor="middle">1.76×</text>
+    <text x="852" y="355" text-anchor="middle">U-Net</text><text x="967" y="355" text-anchor="middle">SegFormer</text>
+  </g>
+  <text x="550" y="400" text-anchor="middle" font-family="Arial" font-size="13" fill="#444">Absolute mIoUs are not compared: U-Net uses LoveDA; SegFormer uses OpenEarthMap.</text>
+</svg>

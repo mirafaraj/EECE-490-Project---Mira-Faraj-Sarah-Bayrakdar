@@ -1,0 +1,8 @@
+class,iou
+Background,0.53558046
+Building,0.55529153
+Road,0.5132726
+Water,0.6614184
+Barren,0.36362123
+Forest,0.3778168
+Agriculture,0.5200223

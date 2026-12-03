@@ -1,0 +1,2 @@
+mean_training_miou,mean_validation_miou,mean_miou_gap,miou_gap_std,mean_training_accuracy,mean_validation_accuracy,mean_accuracy_gap
+0.607445114850998,0.4950976550579071,0.11234745979309083,0.019176988742633752,0.7478400647640229,0.6767126858234406,0.07112737894058227

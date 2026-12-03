@@ -1,0 +1,7 @@
+index,domain,miou,example_type
+568,Urban,0.5927108366949535,success
+582,Urban,0.5675600074304573,success
+495,Urban,0.5633091227615538,success
+381,Rural,0.08467099085480971,failure
+113,Rural,0.0870515505472819,failure
+45,Rural,0.1217410558165085,failure

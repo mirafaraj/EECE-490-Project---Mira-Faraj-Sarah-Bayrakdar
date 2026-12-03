@@ -1,0 +1,4 @@
+variant,dataset,evaluation_images,miou,miou_delta_vs_pytorch,macro_f1,pixel_accuracy,pixel_agreement_vs_pytorch,model_size_mib,size_reduction_vs_pytorch_percent,median_cpu_latency_ms,p95_cpu_latency_ms,speedup_vs_pytorch,peak_process_rss_mib,cpu_threads
+pytorch_fp32,LoveDA locked evaluation,1000,0.4974008853,0.0000000000,0.6593539842,0.6755311508,1.0000000000,54.769038,0.0000,3300.286669,4296.928432,1.000000,3287.875000,2
+onnx_fp32,LoveDA locked evaluation,1000,0.4974008976,0.0000000123,0.6593539984,0.6755311577,0.9999998572,54.665816,0.1885,2263.753716,2969.898167,1.457882,2816.285156,2
+onnx_int8,LoveDA locked evaluation,1000,0.4798246089,-0.0175762764,0.6446331514,0.6618123449,0.9332501603,13.840408,74.7295,1931.074096,2783.344905,1.709042,2816.285156,2

@@ -1,0 +1,2 @@
+best_epoch,validation_miou,validation_pixel_accuracy,urban_validation_miou,rural_validation_miou,balanced_train_subset_miou,balanced_train_subset_pixel_accuracy,train_validation_miou_gap,total_parameters,checkpoint_size_mb,median_cpu_inference_ms
+14,0.4869089126586914,0.6771361231803894,0.5346216559410095,0.3972034454345703,0.5752,0.7271,0.08829108734130864,14329079,54.768012046813965,893.9997020006558

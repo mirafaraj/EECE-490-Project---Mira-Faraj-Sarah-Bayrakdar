@@ -1,0 +1,63 @@
+{
+  "provider": "CPUExecutionProvider",
+  "sample_count": 8,
+  "tile_shape": [
+    512,
+    512
+  ],
+  "mean_absolute_error": 1.2080724515149226e-06,
+  "max_absolute_error": 2.574920654296875e-05,
+  "mask_agreement": 1.0,
+  "per_sample": [
+    {
+      "sample": "vegas_3",
+      "mean_absolute_error": 1.0593232673272723e-06,
+      "max_absolute_error": 1.049041748046875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_30",
+      "mean_absolute_error": 1.0471836731085205e-06,
+      "max_absolute_error": 1.1444091796875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_31",
+      "mean_absolute_error": 1.360100782221707e-06,
+      "max_absolute_error": 1.049041748046875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_32",
+      "mean_absolute_error": 1.0475931730979937e-06,
+      "max_absolute_error": 1.0967254638671875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_34",
+      "mean_absolute_error": 1.435031435903511e-06,
+      "max_absolute_error": 2.574920654296875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_35",
+      "mean_absolute_error": 1.1316961945340154e-06,
+      "max_absolute_error": 1.33514404296875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_36",
+      "mean_absolute_error": 1.2095156307623256e-06,
+      "max_absolute_error": 1.049041748046875e-05,
+      "mask_agreement": 1.0
+    },
+    {
+      "sample": "vegas_37",
+      "mean_absolute_error": 1.3741353086516028e-06,
+      "max_absolute_error": 1.3828277587890625e-05,
+      "mask_agreement": 1.0
+    }
+  ],
+  "onnx_sha256": "dfdef36917c0df6df3e52c29ece6c588471bd8fe17f9fa43906547c8a379e26e",
+  "checkpoint_sha256": "68f1c70396d3e1b5a9b752408cadbafa90c655da816564ce7d9646b112392ac0"
+}

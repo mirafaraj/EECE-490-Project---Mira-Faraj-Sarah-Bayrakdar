@@ -1,0 +1,2 @@
+input_size,warmup_runs,timed_runs,cpu_threads,mean_inference_ms,median_inference_ms,standard_deviation_ms
+1 x 3 x 512 x 512,5,20,1,1024.9214204498458,893.9997020006558,188.17448281409526

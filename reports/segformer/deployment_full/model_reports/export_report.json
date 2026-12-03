@@ -1,0 +1,72 @@
+{
+  "fp32": {
+    "checker": "passed",
+    "input_name": "pixel_values",
+    "input_shape": [
+      1,
+      3,
+      512,
+      512
+    ],
+    "input_dtype": "FLOAT",
+    "output_name": "logits",
+    "output_shape": [
+      1,
+      9,
+      512,
+      512
+    ],
+    "output_dtype": "FLOAT",
+    "node_count": 640,
+    "initializer_dtypes": {
+      "FLOAT": 204
+    },
+    "inferred_value_dtypes": {
+      "FLOAT": 433,
+      "INT64": 207
+    },
+    "fp16_tensor_count": 0,
+    "variant": "onnx_fp32",
+    "bytes": 15033182,
+    "sha256": "dfdef36917c0df6df3e52c29ece6c588471bd8fe17f9fa43906547c8a379e26e",
+    "opset": 17,
+    "fixed_spatial_shape": [
+      512,
+      512
+    ]
+  },
+  "fp16": {
+    "checker": "passed",
+    "input_name": "pixel_values",
+    "input_shape": [
+      1,
+      3,
+      512,
+      512
+    ],
+    "input_dtype": "FLOAT",
+    "output_name": "logits",
+    "output_shape": [
+      1,
+      9,
+      512,
+      512
+    ],
+    "output_dtype": "FLOAT16",
+    "node_count": 651,
+    "initializer_dtypes": {
+      "FLOAT16": 204
+    },
+    "inferred_value_dtypes": {
+      "FLOAT16": 434,
+      "INT64": 207,
+      "FLOAT": 10
+    },
+    "fp16_tensor_count": 638,
+    "variant": "onnx_fp16",
+    "bytes": 7661961,
+    "sha256": "c6baac5317da89d834067c03d1e7e09fb369519f8f05fd1ae40b7b5a8944b1e3",
+    "source_sha256": "dfdef36917c0df6df3e52c29ece6c588471bd8fe17f9fa43906547c8a379e26e",
+    "keep_io_types": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "int8_miou_change_vs_onnx_fp32": -0.017576288689084785,
+  "int8_macro_f1_change_vs_onnx_fp32": -0.014720847057888786,
+  "int8_pixel_accuracy_change_vs_onnx_fp32": -0.013718812800529778,
+  "int8_miou_change_vs_pytorch_fp32": -0.01757627640303261,
+  "int8_size_reduction_percent_vs_onnx_fp32": 74.6817860590406,
+  "int8_speedup_vs_onnx_fp32_median": 1.172276983409917,
+  "int8_speedup_vs_pytorch_fp32_median": 1.7090419657309366,
+  "prediction_agreement": {
+    "onnx_fp32_vs_pytorch_fp32": 0.9999998571713331,
+    "onnx_int8_vs_pytorch_fp32": 0.9332501602875148,
+    "onnx_int8_vs_onnx_fp32": 0.9332501632223504
+  }
+}

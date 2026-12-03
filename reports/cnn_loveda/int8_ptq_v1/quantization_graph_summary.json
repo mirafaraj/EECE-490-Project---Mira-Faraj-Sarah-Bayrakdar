@@ -1,0 +1,41 @@
+{
+  "format": "QDQ static INT8",
+  "requested_quantized_ops": [
+    "Conv",
+    "Gemm",
+    "MatMul"
+  ],
+  "all_operator_counts": {
+    "Add": 8,
+    "Concat": 14,
+    "Conv": 31,
+    "DequantizeLinear": 121,
+    "Gather": 10,
+    "MaxPool": 1,
+    "QuantizeLinear": 59,
+    "Relu": 27,
+    "Resize": 5,
+    "Shape": 10,
+    "Slice": 5,
+    "Unsqueeze": 10
+  },
+  "target_operator_summary": [
+    {
+      "op_type": "Conv",
+      "count": 31,
+      "quantized_count": 31
+    }
+  ],
+  "non_target_operations_left_unquantized_or_mixed": {
+    "Add": 8,
+    "Concat": 14,
+    "Gather": 10,
+    "MaxPool": 1,
+    "Relu": 27,
+    "Resize": 5,
+    "Shape": 10,
+    "Slice": 5,
+    "Unsqueeze": 10
+  },
+  "note": "QDQ inserts quantize/dequantize boundaries. Unsupported or non-requested decoder operations remain FP32, producing a mixed-precision graph."
+}

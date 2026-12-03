@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">U-Net ResNet-18 FP32 to INT8 deployment comparison</title>
+  <desc id="desc">Three grouped bar charts compare LoveDA mIoU, model size, and median CPU latency for PyTorch FP32, ONNX FP32, and ONNX INT8.</desc>
+  <rect width="1200" height="430" fill="#ffffff"/>
+  <text x="600" y="30" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Team-trained U-Net/ResNet-18 deployment trade-off</text>
+  <g font-family="Arial" font-size="13" fill="#222">
+    <text x="210" y="65" text-anchor="middle" font-size="16">LoveDA mIoU</text>
+    <line x1="70" y1="340" x2="350" y2="340" stroke="#777"/><line x1="70" y1="90" x2="70" y2="340" stroke="#777"/>
+    <rect x="95" y="91" width="60" height="249" fill="#345995"/><rect x="180" y="91" width="60" height="249" fill="#2a9d8f"/><rect x="265" y="100" width="60" height="240" fill="#e76f51"/>
+    <text x="125" y="84" text-anchor="middle">0.4974</text><text x="210" y="84" text-anchor="middle">0.4974</text><text x="295" y="93" text-anchor="middle">0.4798</text>
+    <text x="125" y="363" text-anchor="middle">PyTorch</text><text x="210" y="363" text-anchor="middle">ONNX</text><text x="295" y="363" text-anchor="middle">INT8</text>
+
+    <text x="600" y="65" text-anchor="middle" font-size="16">Model size (MiB)</text>
+    <line x1="460" y1="340" x2="740" y2="340" stroke="#777"/><line x1="460" y1="90" x2="460" y2="340" stroke="#777"/>
+    <rect x="485" y="112" width="60" height="228" fill="#345995"/><rect x="570" y="112" width="60" height="228" fill="#2a9d8f"/><rect x="655" y="282" width="60" height="58" fill="#e76f51"/>
+    <text x="515" y="105" text-anchor="middle">54.77</text><text x="600" y="105" text-anchor="middle">54.67</text><text x="685" y="275" text-anchor="middle">13.84</text>
+    <text x="515" y="363" text-anchor="middle">PyTorch</text><text x="600" y="363" text-anchor="middle">ONNX</text><text x="685" y="363" text-anchor="middle">INT8</text>
+
+    <text x="990" y="65" text-anchor="middle" font-size="16">Median CPU latency (ms)</text>
+    <line x1="850" y1="340" x2="1130" y2="340" stroke="#777"/><line x1="850" y1="90" x2="850" y2="340" stroke="#777"/>
+    <rect x="875" y="104" width="60" height="236" fill="#345995"/><rect x="960" y="178" width="60" height="162" fill="#2a9d8f"/><rect x="1045" y="202" width="60" height="138" fill="#e76f51"/>
+    <text x="905" y="97" text-anchor="middle">3300</text><text x="990" y="171" text-anchor="middle">2264</text><text x="1075" y="195" text-anchor="middle">1931</text>
+    <text x="905" y="363" text-anchor="middle">PyTorch</text><text x="990" y="363" text-anchor="middle">ONNX</text><text x="1075" y="363" text-anchor="middle">INT8</text>
+  </g>
+  <g font-family="Arial" font-size="12"><rect x="410" y="395" width="14" height="14" fill="#345995"/><text x="430" y="407">PyTorch FP32</text><rect x="535" y="395" width="14" height="14" fill="#2a9d8f"/><text x="555" y="407">ONNX FP32</text><rect x="650" y="395" width="14" height="14" fill="#e76f51"/><text x="670" y="407">ONNX INT8</text></g>
+</svg>

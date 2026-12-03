@@ -1,0 +1,13 @@
+{
+  "drive_project_dir": "/content/drive/MyDrive/EECE490/ML project",
+  "validation_dir": "data/openearthmap_validation_full",
+  "calibration_dir": "data/openearthmap_int8_calibration",
+  "model_snapshot_dir": "models/satlens-segformer",
+  "fp32_onnx": "models/deployment/satlens_segformer_512_fp32.onnx",
+  "int8_onnx": "models/deployment/satlens_segformer_512_int8.onnx",
+  "supplementary_fp16_onnx": "models/deployment/satlens_segformer_512_fp16.onnx",
+  "debug_output_dir": "outputs/deployment_colab/debug",
+  "full_output_dir": "outputs/deployment_colab/full",
+  "report_dir": "reports/deployment_colab",
+  "core_variants": ["pytorch_fp32", "onnx_fp32", "onnx_int8"]
+}

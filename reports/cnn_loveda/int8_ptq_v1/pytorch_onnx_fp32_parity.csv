@@ -1,0 +1,6 @@
+file,mean_abs_logit_error,max_abs_logit_error,prediction_agreement
+Train/Urban/images_png/2335.png,8.778247888585611e-07,4.1961669921875e-05,1.0
+Train/Urban/images_png/2478.png,3.035752570212935e-06,8.7738037109375e-05,1.0
+Train/Urban/images_png/2337.png,3.2608227229502518e-06,8.58306884765625e-05,0.9999990463256836
+Train/Urban/images_png/2509.png,1.1370168522262247e-06,4.57763671875e-05,1.0
+Train/Urban/images_png/1521.png,1.376206114400702e-06,8.0108642578125e-05,1.0

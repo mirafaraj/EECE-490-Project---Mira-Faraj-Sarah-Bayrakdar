@@ -1,0 +1,2 @@
+checkpoint_epoch,validation_miou,validation_pixel_accuracy,urban_validation_miou,rural_validation_miou
+32,0.5038604736328125,0.6876623034477234,0.5453208684921265,0.4116881489753723

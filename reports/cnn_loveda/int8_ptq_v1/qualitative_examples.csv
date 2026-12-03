@@ -1,0 +1,7 @@
+file,agreement,example_type
+Val/Rural/images_png/2874.png,0.9943058343137934,success
+Val/Rural/images_png/2660.png,0.988224983215332,success
+Val/Rural/images_png/2803.png,0.9791278839111328,success
+Val/Urban/images_png/3827.png,0.8897075653076172,failure
+Val/Urban/images_png/3610.png,0.8875913619995117,failure
+Val/Urban/images_png/4189.png,0.8755264282226562,failure

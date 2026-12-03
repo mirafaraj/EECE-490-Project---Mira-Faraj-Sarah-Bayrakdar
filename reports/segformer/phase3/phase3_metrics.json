@@ -1,0 +1,492 @@
+{
+  "protocol": {
+    "dataset": "OpenEarthMap v1 checkpoint-author validation subset",
+    "ground_truth_mapping": {
+      "0": "background",
+      "1": "bareland",
+      "2": "rangeland",
+      "3": "developed",
+      "4": "road",
+      "5": "tree",
+      "6": "water",
+      "7": "agriculture",
+      "8": "building"
+    },
+    "observed_ground_truth_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "native_background": 0,
+    "native_ignore_index": null,
+    "model_loss_ignore_index": 255,
+    "headline_metric_classes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "headline_metric_note": "Foreground classes 1-8, matching the SatLens notebook. Background 0 is a real class, not an ignore label; all-class metrics are also reported.",
+    "tile_size": 512,
+    "overlap": 96,
+    "batch_size": 2
+  },
+  "foreground_metrics": {
+    "class_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "miou": 0.5964528754863774,
+    "macro_f1": 0.7363327152600297,
+    "pixel_accuracy": 0.7624044689694751,
+    "per_class": [
+      {
+        "id": 1,
+        "label": "bareland",
+        "iou": 0.3731010645013033,
+        "f1": 0.5434429761174352,
+        "support_pixels": 740466,
+        "predicted_pixels": 923635
+      },
+      {
+        "id": 2,
+        "label": "rangeland",
+        "iou": 0.5037460148369306,
+        "f1": 0.6699881627171699,
+        "support_pixels": 6404079,
+        "predicted_pixels": 5329188
+      },
+      {
+        "id": 3,
+        "label": "developed",
+        "iou": 0.5080737440918023,
+        "f1": 0.6738049065336342,
+        "support_pixels": 3674991,
+        "predicted_pixels": 3538085
+      },
+      {
+        "id": 4,
+        "label": "road",
+        "iou": 0.44657100267639055,
+        "f1": 0.6174200946239927,
+        "support_pixels": 1228507,
+        "predicted_pixels": 1172364
+      },
+      {
+        "id": 5,
+        "label": "tree",
+        "iou": 0.7112192310021455,
+        "f1": 0.8312426813782736,
+        "support_pixels": 6140748,
+        "predicted_pixels": 6546921
+      },
+      {
+        "id": 6,
+        "label": "water",
+        "iou": 0.8013393634908139,
+        "f1": 0.8897150417430496,
+        "support_pixels": 2988282,
+        "predicted_pixels": 3112015
+      },
+      {
+        "id": 7,
+        "label": "agriculture",
+        "iou": 0.6794215215804136,
+        "f1": 0.8091137488116102,
+        "support_pixels": 2489728,
+        "predicted_pixels": 3196538
+      },
+      {
+        "id": 8,
+        "label": "building",
+        "iou": 0.748151061711219,
+        "f1": 0.8559341101550728,
+        "support_pixels": 2860836,
+        "predicted_pixels": 2708095
+      }
+    ]
+  },
+  "all_class_metrics": {
+    "class_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "miou": 0.6377862648820408,
+    "macro_f1": 0.7638484030607926,
+    "pixel_accuracy": 0.7635317866348206,
+    "per_class": [
+      {
+        "id": 0,
+        "label": "background",
+        "iou": 0.9684533800473493,
+        "f1": 0.983973905466894,
+        "support_pixels": 133883,
+        "predicted_pixels": 134679
+      },
+      {
+        "id": 1,
+        "label": "bareland",
+        "iou": 0.3731010645013033,
+        "f1": 0.5434429761174352,
+        "support_pixels": 740466,
+        "predicted_pixels": 923635
+      },
+      {
+        "id": 2,
+        "label": "rangeland",
+        "iou": 0.5037460148369306,
+        "f1": 0.6699881627171699,
+        "support_pixels": 6404079,
+        "predicted_pixels": 5329188
+      },
+      {
+        "id": 3,
+        "label": "developed",
+        "iou": 0.5080737440918023,
+        "f1": 0.6738049065336342,
+        "support_pixels": 3674991,
+        "predicted_pixels": 3538085
+      },
+      {
+        "id": 4,
+        "label": "road",
+        "iou": 0.44657100267639055,
+        "f1": 0.6174200946239927,
+        "support_pixels": 1228507,
+        "predicted_pixels": 1172364
+      },
+      {
+        "id": 5,
+        "label": "tree",
+        "iou": 0.7112192310021455,
+        "f1": 0.8312426813782736,
+        "support_pixels": 6140748,
+        "predicted_pixels": 6546921
+      },
+      {
+        "id": 6,
+        "label": "water",
+        "iou": 0.8013393634908139,
+        "f1": 0.8897150417430496,
+        "support_pixels": 2988282,
+        "predicted_pixels": 3112015
+      },
+      {
+        "id": 7,
+        "label": "agriculture",
+        "iou": 0.6794215215804136,
+        "f1": 0.8091137488116102,
+        "support_pixels": 2489728,
+        "predicted_pixels": 3196538
+      },
+      {
+        "id": 8,
+        "label": "building",
+        "iou": 0.748151061711219,
+        "f1": 0.8559341101550728,
+        "support_pixels": 2860836,
+        "predicted_pixels": 2708095
+      }
+    ]
+  },
+  "timing": {
+    "device": "cpu",
+    "model_load_seconds": 8.343773500004318,
+    "warmup_runs_excluded": 5,
+    "tile_512_batch1_runs": 30,
+    "tile_512_batch1_median_seconds": 0.5418427500007965,
+    "tile_512_batch1_p95_seconds": 0.5698630150007374,
+    "full_image_count": 28,
+    "full_image_median_seconds": 2.0893212999981188,
+    "full_image_p95_seconds": 2.2527606949985057,
+    "full_image_mean_seconds": 1.9548748321433647,
+    "timing_scope": "preprocessed model inference for tile benchmark; tiled inference plus blending for full images; image decoding excluded"
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "torch": "2.9.1+cpu",
+    "torch_threads": 8,
+    "cuda_available": false,
+    "cuda_device": null
+  },
+  "per_image": [
+    {
+      "sample": "vegas_3",
+      "region": "vegas",
+      "foreground_miou": 0.4777531645676992,
+      "foreground_macro_f1": 0.5674626869914509,
+      "foreground_pixel_accuracy": 0.8120520710059171,
+      "elapsed_seconds": 0.8870574000029592,
+      "failure_category": "building confused with developed space"
+    },
+    {
+      "sample": "vegas_37",
+      "region": "vegas",
+      "foreground_miou": 0.3979222747923617,
+      "foreground_macro_f1": 0.47511456545012215,
+      "foreground_pixel_accuracy": 0.8781278106508875,
+      "elapsed_seconds": 0.8727003999956651,
+      "failure_category": "road confused with developed space"
+    },
+    {
+      "sample": "vegas_44",
+      "region": "vegas",
+      "foreground_miou": 0.5335629958064784,
+      "foreground_macro_f1": 0.667809459284918,
+      "foreground_pixel_accuracy": 0.7547242603550296,
+      "elapsed_seconds": 0.7865576999975019,
+      "failure_category": "road confused with developed space"
+    },
+    {
+      "sample": "vegas_7",
+      "region": "vegas",
+      "foreground_miou": 0.4715219292460879,
+      "foreground_macro_f1": 0.5837926848990128,
+      "foreground_pixel_accuracy": 0.7410627218934911,
+      "elapsed_seconds": 0.869294500000251,
+      "failure_category": "road confused with developed space"
+    },
+    {
+      "sample": "vienna_1",
+      "region": "vienna",
+      "foreground_miou": 0.5175776853878824,
+      "foreground_macro_f1": 0.6578832201678632,
+      "foreground_pixel_accuracy": 0.785003,
+      "elapsed_seconds": 2.249457199999597,
+      "failure_category": "building confused with developed space"
+    },
+    {
+      "sample": "vienna_26",
+      "region": "vienna",
+      "foreground_miou": 0.39812821105657825,
+      "foreground_macro_f1": 0.5079171577627496,
+      "foreground_pixel_accuracy": 0.7725735451470903,
+      "elapsed_seconds": 2.2176571000018157,
+      "failure_category": "building confused with developed space"
+    },
+    {
+      "sample": "vienna_45",
+      "region": "vienna",
+      "foreground_miou": 0.3870791884429695,
+      "foreground_macro_f1": 0.48897663214490766,
+      "foreground_pixel_accuracy": 0.592859,
+      "elapsed_seconds": 2.210435900000448,
+      "failure_category": "road confused with developed space"
+    },
+    {
+      "sample": "vienna_8",
+      "region": "vienna",
+      "foreground_miou": 0.4180079159578985,
+      "foreground_macro_f1": 0.5215123715527625,
+      "foreground_pixel_accuracy": 0.747066,
+      "elapsed_seconds": 2.1678079000048456,
+      "failure_category": "building confused with developed space"
+    },
+    {
+      "sample": "western_1",
+      "region": "western",
+      "foreground_miou": 0.42757021445007404,
+      "foreground_macro_f1": 0.5521419300354155,
+      "foreground_pixel_accuracy": 0.7140147265998452,
+      "elapsed_seconds": 2.1205412999988766,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "western_15",
+      "region": "western",
+      "foreground_miou": 0.3342700752972659,
+      "foreground_macro_f1": 0.4546656350676059,
+      "foreground_pixel_accuracy": 0.6729921454329891,
+      "elapsed_seconds": 2.1549683999983245,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "western_22",
+      "region": "western",
+      "foreground_miou": 0.5860240515148336,
+      "foreground_macro_f1": 0.7314818034685222,
+      "foreground_pixel_accuracy": 0.7723853658117881,
+      "elapsed_seconds": 2.189006000000518,
+      "failure_category": "building confused with developed space"
+    },
+    {
+      "sample": "western_6",
+      "region": "western",
+      "foreground_miou": 0.27932125835609284,
+      "foreground_macro_f1": 0.36486046549968293,
+      "foreground_pixel_accuracy": 0.6378344261581503,
+      "elapsed_seconds": 2.209959500003606,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zanzibar_1",
+      "region": "zanzibar",
+      "foreground_miou": 0.5517594817964462,
+      "foreground_macro_f1": 0.697459191736976,
+      "foreground_pixel_accuracy": 0.8037643432617188,
+      "elapsed_seconds": 2.170892299996922,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zanzibar_141",
+      "region": "zanzibar",
+      "foreground_miou": 0.39396458611455143,
+      "foreground_macro_f1": 0.5458661224949163,
+      "foreground_pixel_accuracy": 0.6414356231689453,
+      "elapsed_seconds": 2.0531794000053196,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zanzibar_54",
+      "region": "zanzibar",
+      "foreground_miou": 0.1706525438399378,
+      "foreground_macro_f1": 0.20772293059306826,
+      "foreground_pixel_accuracy": 0.7938833236694336,
+      "elapsed_seconds": 2.0547029999943334,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zanzibar_99",
+      "region": "zanzibar",
+      "foreground_miou": 0.33658999684603447,
+      "foreground_macro_f1": 0.45169478066626256,
+      "foreground_pixel_accuracy": 0.6845714809111362,
+      "elapsed_seconds": 2.0526780000000144,
+      "failure_category": "building confused with developed space"
+    },
+    {
+      "sample": "warminsko-mazurskie_1",
+      "region": "warminsko-mazurskie",
+      "foreground_miou": 0.5317264050533095,
+      "foreground_macro_f1": 0.6740589898206899,
+      "foreground_pixel_accuracy": 0.8028729416656653,
+      "elapsed_seconds": 2.049536200000148,
+      "failure_category": "agriculture confused with rangeland"
+    },
+    {
+      "sample": "warminsko-mazurskie_12",
+      "region": "warminsko-mazurskie",
+      "foreground_miou": 0.3275088643299219,
+      "foreground_macro_f1": 0.4218339485893572,
+      "foreground_pixel_accuracy": 0.546809196472168,
+      "elapsed_seconds": 2.0581124000018463,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "warminsko-mazurskie_7",
+      "region": "warminsko-mazurskie",
+      "foreground_miou": 0.4570063586676456,
+      "foreground_macro_f1": 0.523837630668211,
+      "foreground_pixel_accuracy": 0.8679513931274414,
+      "elapsed_seconds": 2.082454499999585,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "warminsko-mazurskie_9",
+      "region": "warminsko-mazurskie",
+      "foreground_miou": 0.3887199052490324,
+      "foreground_macro_f1": 0.5005048596502434,
+      "foreground_pixel_accuracy": 0.896121211312013,
+      "elapsed_seconds": 2.362590300006559,
+      "failure_category": "agriculture confused with rangeland"
+    },
+    {
+      "sample": "wielkopolskie_10",
+      "region": "wielkopolskie",
+      "foreground_miou": 0.46261783232222625,
+      "foreground_macro_f1": 0.563207767701807,
+      "foreground_pixel_accuracy": 0.890803337097168,
+      "elapsed_seconds": 2.254539499997918,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "wielkopolskie_24",
+      "region": "wielkopolskie",
+      "foreground_miou": 0.23407291453175838,
+      "foreground_macro_f1": 0.31015813144814397,
+      "foreground_pixel_accuracy": 0.36038875579833984,
+      "elapsed_seconds": 2.1985709000000497,
+      "failure_category": "road confused with developed space"
+    },
+    {
+      "sample": "wielkopolskie_36",
+      "region": "wielkopolskie",
+      "foreground_miou": 0.6799372403606229,
+      "foreground_macro_f1": 0.799958370660749,
+      "foreground_pixel_accuracy": 0.8739004918281377,
+      "elapsed_seconds": 2.0143659000023035,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "wielkopolskie_9",
+      "region": "wielkopolskie",
+      "foreground_miou": 0.5510634945969686,
+      "foreground_macro_f1": 0.6576414272611767,
+      "foreground_pixel_accuracy": 0.890263557434082,
+      "elapsed_seconds": 2.0818741000039154,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zachodniopomorskie_1",
+      "region": "zachodniopomorskie",
+      "foreground_miou": 0.3651581642872501,
+      "foreground_macro_f1": 0.41880595570306883,
+      "foreground_pixel_accuracy": 0.889744758605957,
+      "elapsed_seconds": 2.086655699997209,
+      "failure_category": "agriculture confused with rangeland"
+    },
+    {
+      "sample": "zachodniopomorskie_3",
+      "region": "zachodniopomorskie",
+      "foreground_miou": 0.5307681788443759,
+      "foreground_macro_f1": 0.6502020042267462,
+      "foreground_pixel_accuracy": 0.889440756847486,
+      "elapsed_seconds": 2.0919868999990285,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zachodniopomorskie_7",
+      "region": "zachodniopomorskie",
+      "foreground_miou": 0.4938629072188503,
+      "foreground_macro_f1": 0.5955991222226839,
+      "foreground_pixel_accuracy": 0.8697853088378906,
+      "elapsed_seconds": 2.1041948000056436,
+      "failure_category": "tree confused with rangeland"
+    },
+    {
+      "sample": "zachodniopomorskie_9",
+      "region": "zachodniopomorskie",
+      "foreground_miou": 0.31563171582538885,
+      "foreground_macro_f1": 0.3766873989781133,
+      "foreground_pixel_accuracy": 0.8289171770423451,
+      "elapsed_seconds": 2.0847180999990087,
+      "failure_category": "tree confused with rangeland"
+    }
+  ],
+  "gpu_timing": null
+}

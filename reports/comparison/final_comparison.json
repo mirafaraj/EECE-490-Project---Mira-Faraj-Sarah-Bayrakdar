@@ -1,0 +1,59 @@
+{
+  "scope": "Within-model PTQ deployment comparison; absolute cross-dataset mIoUs are not directly comparable.",
+  "cnn_baseline": {
+    "model": "U-Net with ResNet-18 encoder",
+    "dataset": "LoveDA",
+    "evaluation_images": 1000,
+    "architecture": {
+      "model_class": "segmentation_models_pytorch.Unet",
+      "encoder": "ResNet-18",
+      "decoder": "U-Net decoder with five skip-connected stages",
+      "decoder_channels": [256, 128, 64, 32, 16],
+      "segmentation_head": "3x3 Conv2d, 16 to 7 channels",
+      "classes": ["Background", "Building", "Road", "Water", "Barren", "Forest", "Agriculture"],
+      "parameters": 14329079
+    },
+    "checkpoint": {
+      "epoch": 32,
+      "sha256": "8bb028301cdbc7da1c99b5aab0a1be538ab443127e5569cee8bf6a03dc98571a",
+      "preserved": true
+    },
+    "calibration": {
+      "method": "MinMax",
+      "format": "static QDQ INT8",
+      "activation_type": "QInt8",
+      "weight_type": "QInt8",
+      "sample_count": 100,
+      "source": "LoveDA training split only",
+      "urban": 50,
+      "rural": 50,
+      "overlap_with_validation_or_test": false
+    },
+    "runtime": {
+      "hardware": "Colab x86_64 CPU",
+      "cpu_threads": 2,
+      "torch": "2.14.1+cpu",
+      "segmentation_models_pytorch": "0.6.0",
+      "onnx": "1.23.2",
+      "onnxruntime": "1.32.0"
+    },
+    "results": {
+      "pytorch_fp32": {"miou": 0.4974008853, "macro_f1": 0.6593539842, "pixel_accuracy": 0.6755311508, "size_mib": 54.769038, "median_cpu_latency_ms": 3300.286669, "p95_cpu_latency_ms": 4296.928432, "peak_process_rss_mib": 3287.875},
+      "onnx_fp32": {"miou": 0.4974008976, "macro_f1": 0.6593539984, "pixel_accuracy": 0.6755311577, "agreement_vs_pytorch": 0.9999998572, "size_mib": 54.665816, "median_cpu_latency_ms": 2263.753716, "p95_cpu_latency_ms": 2969.898167, "speedup_vs_pytorch": 1.457882},
+      "onnx_int8": {"miou": 0.4798246089, "miou_change_vs_pytorch": -0.0175762764, "miou_retention": 0.9646637613, "macro_f1": 0.6446331514, "pixel_accuracy": 0.6618123449, "agreement_vs_pytorch": 0.9332501603, "size_mib": 13.840408, "size_reduction_vs_pytorch": 0.7472950260, "median_cpu_latency_ms": 1931.074096, "p95_cpu_latency_ms": 2783.344905, "speedup_vs_pytorch": 1.709041966}
+    },
+    "qat_performed": false,
+    "decision": "Stop for review; do not begin QAT without explicit approval."
+  },
+  "segformer": {
+    "dataset": "OpenEarthMap checkpoint-author holdout",
+    "evaluation_images": 269,
+    "calibration": {"method": "MinMax", "format": "static QDQ INT8", "activation_type": "QUInt8", "weight_type": "QInt8", "sample_count": 32},
+    "results": {
+      "pytorch_fp32": {"miou": 0.5614185555, "macro_f1": 0.7111241960, "pixel_accuracy": 0.7319590088, "size_mib": 14.202099, "median_cpu_latency_ms": 7312.471976, "p95_cpu_latency_ms": 8330.608488},
+      "onnx_fp32": {"miou": 0.5614185158, "agreement_vs_pytorch": 0.9999997749, "size_mib": 14.336760, "speedup_vs_pytorch": 1.608496},
+      "onnx_int8": {"miou": 0.4983121850, "miou_change_vs_pytorch": -0.0631063706, "miou_retention": 0.8875947901, "macro_f1": 0.6533344093, "pixel_accuracy": 0.6985511966, "agreement_vs_pytorch": 0.8709050496, "size_mib": 4.166611, "size_reduction_vs_pytorch": 0.7066200734, "median_cpu_latency_ms": 4163.344746, "p95_cpu_latency_ms": 5453.244150, "speedup_vs_pytorch": 1.756394}
+    }
+  },
+  "cross_model_interpretation": "The CNN retained more of its own FP32 mIoU after INT8 PTQ. Both models became substantially smaller and faster. Absolute mIoUs must not be compared because the datasets and evaluation protocols differ."
+}

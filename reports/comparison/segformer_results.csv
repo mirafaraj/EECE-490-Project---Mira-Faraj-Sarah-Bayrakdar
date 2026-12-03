@@ -1,0 +1,4 @@
+variant,dataset,evaluation_images,miou,miou_delta_vs_pytorch,macro_f1,pixel_accuracy,pixel_agreement_vs_pytorch,model_size_mib,size_reduction_vs_pytorch_percent,median_cpu_latency_ms,p95_cpu_latency_ms,speedup_vs_pytorch,peak_process_rss_mib
+pytorch_fp32,OpenEarthMap checkpoint-author holdout,269,0.5614185555,0.0000000000,0.7111241960,0.7319590088,1.0000000000,14.202099,0.0000,7312.471976,8330.608488,1.000000,807.429688
+onnx_fp32,OpenEarthMap checkpoint-author holdout,269,0.5614185158,-0.0000000398,0.7111241630,0.7319589675,0.9999997749,14.336760,-0.9482,4546.154554,5735.790387,1.608496,1119.132812
+onnx_int8,OpenEarthMap checkpoint-author holdout,269,0.4983121850,-0.0631063706,0.6533344093,0.6985511966,0.8709050496,4.166611,70.6620,4163.344746,5453.244150,1.756394,981.742188

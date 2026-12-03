@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-02T10:19:21.659202+00:00",
+  "run_mode": "full",
+  "sample_count": 269,
+  "core_device": "cpu",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "tile_size": 512,
+  "overlap": 96,
+  "batch_size": 1,
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "logical_cpu_count": 2,
+  "ram_bytes": 13605818368,
+  "torch": "2.14.1+cpu",
+  "onnxruntime": "1.24.4",
+  "available_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "dataset_gate": {
+    "validation_count": 269,
+    "calibration_count": 32,
+    "disjoint": true,
+    "validation_manifest_sha256": "73bbc253cde0007034a6675833fa814591224d25371012b0b10f934a5e170528",
+    "calibration_manifest_sha256": "510caf04aaca9364cef70e14d2b82f795c9aad50c9d099909b8d32713c9bcc3a"
+  },
+  "results": "/content/drive/MyDrive/EECE490/ML project/outputs/deployment_colab/full",
+  "reports": "/content/drive/MyDrive/EECE490/ML project/reports/deployment_colab/full"
+}

@@ -1,0 +1,34 @@
+# External artifacts
+
+Large datasets, checkpoints, ONNX models, full prediction caches, and Colab runtime outputs are intentionally excluded from Git.
+
+## SegFormer
+
+- Hugging Face checkpoint: `boehnen/satlens-segformer`
+- Revision: `19cdd879e535d76e7fcbbd1e8b54dac9c1da90d6`
+- `model.safetensors` SHA-256: `68f1c70396d3e1b5a9b752408cadbafa90c655da816564ce7d9646b112392ac0`
+- ONNX FP32 SHA-256: `dfdef36917c0df6df3e52c29ece6c588471bd8fe17f9fa43906547c8a379e26e`
+- ONNX INT8 SHA-256: `413251a9ab4ee3c6a87e4a66dd301df5cf45f5504c2d86da5859bf3fff033484`
+- Durable Drive project: `/content/drive/MyDrive/EECE490/ML project`
+- Full reports: `/content/drive/MyDrive/EECE490/ML project/reports/deployment_colab/full`
+- Full prediction caches: `/content/drive/MyDrive/EECE490/ML project/outputs/deployment_colab/full`
+- Dataset: OpenEarthMap; 269 checkpoint-author validation pairs plus 32 disjoint training-only calibration images.
+
+## U-Net/ResNet-18
+
+- Architecture: `segmentation_models_pytorch.Unet` with ResNet-18 encoder and seven-class segmentation head.
+- Best checkpoint: epoch 32.
+- Checkpoint SHA-256: `8bb028301cdbc7da1c99b5aab0a1be538ab443127e5569cee8bf6a03dc98571a`
+- Durable Drive results: `/content/drive/MyDrive/EECE490_Project/unet_resnet18_int8_ptq_v1`
+- Dataset: LoveDA; 1,000-image locked evaluation split plus 100 disjoint training-only calibration images.
+- Source paths and authoritative result files are listed in `reports/comparison/source_result_manifest.csv`.
+
+## Vehicle detector
+
+- Model: YOLO11n-OBB fine-tuned on VEDAI.
+- The notebook expects its best checkpoint under `/content/drive/MyDrive/VEDAI_vehicle_backup/best.pt`.
+- Model weights and VEDAI archives are excluded from Git.
+
+## Integrity policy
+
+Do not commit datasets, archives, model weights, or generated prediction directories. Final CSV, JSON, Markdown, SVG/PNG figures, notebooks, manifests, and selected qualitative examples are kept in the repository. Re-download or restore external artifacts using the documented immutable revisions and hashes.

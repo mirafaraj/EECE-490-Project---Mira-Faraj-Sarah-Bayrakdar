@@ -1,0 +1,66 @@
+[
+  {
+    "kind": "failure",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "tree confused with rangeland",
+    "sample_id": "western_24",
+    "foreground_miou": 0.13313463759317432,
+    "file": "failure_01_western_24.png"
+  },
+  {
+    "kind": "failure",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "tree confused with rangeland",
+    "sample_id": "zanzibar_93",
+    "foreground_miou": 0.13527426981036064,
+    "file": "failure_02_zanzibar_93.png"
+  },
+  {
+    "kind": "failure",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "tree confused with rangeland",
+    "sample_id": "western_13",
+    "foreground_miou": 0.14061135909431755,
+    "file": "failure_03_western_13.png"
+  },
+  {
+    "kind": "failure",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "agriculture confused with rangeland",
+    "sample_id": "wielkopolskie_24",
+    "foreground_miou": 0.15425047852625057,
+    "file": "failure_04_wielkopolskie_24.png"
+  },
+  {
+    "kind": "failure",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "tree confused with rangeland",
+    "sample_id": "zanzibar_54",
+    "foreground_miou": 0.16409193892640236,
+    "file": "failure_05_zanzibar_54.png"
+  },
+  {
+    "kind": "success",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "highest foreground mIoU",
+    "sample_id": "wielkopolskie_39",
+    "foreground_miou": 0.586359737654951,
+    "file": "success_06_wielkopolskie_39.png"
+  },
+  {
+    "kind": "success",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "highest foreground mIoU",
+    "sample_id": "vegas_47",
+    "foreground_miou": 0.5916185232553041,
+    "file": "success_07_vegas_47.png"
+  },
+  {
+    "kind": "success",
+    "selection": "five lowest or three highest foreground mIoU; stable id tie-break",
+    "category": "highest foreground mIoU",
+    "sample_id": "wielkopolskie_12",
+    "foreground_miou": 0.6817817835735273,
+    "file": "success_08_wielkopolskie_12.png"
+  }
+]
