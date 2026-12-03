@@ -1,0 +1,10 @@
+Post-training INT8 quantization experiment
+
+               Model  Exported size (MB)  Precision (%)  Recall (%)  mAP50 (%)  mAP50–95 (%)  Inference (ms/image)
+                FP32               11.21          91.10       89.47      95.53         73.66                256.50
+INT8 mixed precision                3.67          93.08       88.13      95.70         73.73                192.33
+
+Exported size reduction: 67.30%
+INT8 mAP50 change: +0.16 percentage points
+
+Measurements use Colab CPU. Hardware deployment remains untested.
