@@ -240,3 +240,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Self-contained final shared demo: original INT8 models, samples and clean results.
+!shared_demo/EECE490_Shared_Assets.zip
+!shared_demo/EECE490_Clean_Demo_Outputs.zip

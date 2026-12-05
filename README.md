@@ -2,6 +2,10 @@
 
 EECE 490 project by Mira Faraj and Sarah Bayrakdar. The system combines land-cover semantic segmentation with aerial vehicle detection and studies deployment on a small CPU machine.
 
+## Run the completed shared demo
+
+Start with [the shared tutorial and completed run](shared_demo/README.md). The [executed notebook](shared_demo/EECE490_Shared_Setup_and_Demo_Executed.ipynb) shows both original INT8 models running on the same images. The [assets ZIP](shared_demo/EECE490_Shared_Assets.zip) includes the required model exports, two sample images and both component reports. Download it, then follow the notebook in Colab CPU. No training, calibration or private Drive access is needed. [Clean demo outputs](shared_demo/EECE490_Clean_Demo_Outputs.zip) preserve masks, predictions, overlays and model/image hashes. These qualitative outputs do not measure combined accuracy or combined benchmark latency.
+
 ## Project components
 
 - **SatLens SegFormer-B0:** pretrained OpenEarthMap land-cover segmentation with overlap-tiled inference, GeoTIFF support, ONNX export, and static INT8 post-training quantization.
@@ -42,7 +46,7 @@ src/                     SegFormer inference, ONNX, quantization, and reporting 
 tests/                   Automated tests
 ```
 
-Large datasets, model weights, ONNX files, prediction caches, and runtime outputs are deliberately excluded from Git. Their verified locations and hashes are recorded in `docs/EXTERNAL_ARTIFACTS.md`.
+Large datasets and most experimental model artifacts remain outside Git; their locations and hashes are recorded in `docs/EXTERNAL_ARTIFACTS.md`. The self-contained `shared_demo/` assets and clean outputs ZIPs are included so the submitted demonstration can run without private Drive access.
 
 ## Reproducing the SegFormer code
 
