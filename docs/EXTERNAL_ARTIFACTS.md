@@ -35,3 +35,14 @@ The public `shared_demo/EECE490_Shared_Assets.zip` includes the exact U-Net INT8
 Private Drive paths above document original experiment locations. They are not public download links. A recipient can run the public shared demo using its bundled original INT8 models and sample images. Full checkpoint/FP32 reproduction uses `Mira_Land_Cover_Source.zip` and `Sarah_Vehicle_Detection_Report_and_Run_Kit.zip`, provided separately with the submission.
 
 Keep the source and export hashes with their original manifests. The two shared-demo ZIPs are intentional repository exceptions to the general model/archive ignore rules. Raw datasets remain at their official sources.
+
+## Submitted source ZIP integrity
+
+The following two files are submitted alongside the report, outside Git. Both ZIPs passed a complete CRC integrity check on 5 December 2026.
+
+| Archive | Bytes | SHA-256 | Verified contents |
+|---|---:|---|---|
+| Mira_Land_Cover_Source.zip | 179686287 | d63c18bf5ddb1edd0b0b92c3d0f36fb92a9d6da04e3deb256f7810fa1fd07119 | source_code/demo/run_unet.py, demo/evaluate_unet.py, demo/reproduce_unet_ptq.py, requirements-demo.txt, complete FP32 and INT8 ONNX models, checkpoint, notebooks and evidence |
+| Sarah_Vehicle_Detection_Report_and_Run_Kit.zip | 23471677 | 0b6aebd75d77c77dddc2b12dd8368e0da3547cb2b6d51d55645044f7ad9a2e37 | Run_Sarah_Vehicle_Model.ipynb, models/vehicle.pt, original FP32 and mixed-INT8 OpenVINO exports, split/calibration manifests and result records |
+
+For Mira's package, the demo, requirements and model paths are relative to the extracted source_code directory.
