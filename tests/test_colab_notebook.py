@@ -25,7 +25,7 @@ def test_notebook_has_required_resume_and_evidence_contract():
         "CALIBRATION_COUNT = 32", "RUN_MODE", "verify_dataset_gate",
         "run_resumable_variant", "pytorch_fp32", "onnx_fp32", "onnx_int8",
         "CPUExecutionProvider", "complete 269-image run", "deployment_comparison.csv",
-        "experiment_log.json", "FP16 is preserved",
+        "experiment_log.json", "FP16_SUPPLEMENTARY", "fp16_inventory",
     ]
     for token in required:
         assert token in text

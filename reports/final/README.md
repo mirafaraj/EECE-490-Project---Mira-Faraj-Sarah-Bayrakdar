@@ -1,5 +1,5 @@
 # Final combined report
 
-[EECE490_Combined_Project_Report.docx](EECE490_Combined_Project_Report.docx) is the revised combined report for both components and the completed clean INT8 demo. It includes the practical setup and reproduction tutorials.
+[EECE490_Combined_Project_Report.docx](EECE490_Combined_Project_Report.docx) is the final 18-page report covering both components, the clean INT8 demo and practical setup/reproduction tutorials.
 
-This report supersedes the older separate component report PDFs retained inside the shared assets ZIP. Extended standalone tutorials use the two full source packages supplied separately with the submission, as explained in sections 8.2–9.
+This is the current version. The older separate PDFs inside the fixed demo assets archive are component references. The extended standalone tutorials use the two full source packages supplied separately with the submission.
