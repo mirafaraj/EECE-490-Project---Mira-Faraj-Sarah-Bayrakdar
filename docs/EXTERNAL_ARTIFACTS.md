@@ -1,6 +1,6 @@
 # External artifacts
 
-Large datasets, checkpoints, ONNX models, full prediction caches, and Colab runtime outputs are intentionally excluded from Git.
+The public `shared_demo/EECE490_Shared_Assets.zip` includes the exact U-Net INT8 and vehicle mixed-INT8 exports needed for the shared tutorial. `shared_demo/EECE490_Clean_Demo_Outputs.zip` preserves its clean run. The complete source packages are supplied separately with the submission; raw datasets and most other model artifacts remain outside Git.
 
 ## SegFormer
 
@@ -26,9 +26,12 @@ Large datasets, checkpoints, ONNX models, full prediction caches, and Colab runt
 ## Vehicle detector
 
 - Model: YOLO11n-OBB fine-tuned on VEDAI.
-- The notebook expects its best checkpoint under `/content/drive/MyDrive/VEDAI_vehicle_backup/best.pt`.
-- Model weights and VEDAI archives are excluded from Git.
+- The final export source is the dated continued-run checkpoint under `VEDAI_vehicle_backup/continued_20261201_163848/best.pt`. The older shared-root backup is historical.
+- The full submitted run kit includes this checkpoint as `models/vehicle.pt`, SHA-256 `0d3e078f483e0059c533c6ec5ed2356357334fbe635b0a4762233bbfbda5e79b`.
+- The public demo includes the original mixed-INT8 OpenVINO export. The checkpoint and FP32 export are supplied separately in Sarah’s run kit.
 
-## Integrity policy
+## Artifact access and integrity
 
-Do not commit datasets, archives, model weights, or generated prediction directories. Final CSV, JSON, Markdown, SVG/PNG figures, notebooks, manifests, and selected qualitative examples are kept in the repository. Re-download or restore external artifacts using the documented immutable revisions and hashes.
+Private Drive paths above document original experiment locations. They are not public download links. A recipient can run the public shared demo using its bundled original INT8 models and sample images. Full checkpoint/FP32 reproduction uses `Mira_Land_Cover_Source.zip` and `Sarah_Vehicle_Detection_Report_and_Run_Kit.zip`, provided separately with the submission.
+
+Keep the source and export hashes with their original manifests. The two shared-demo ZIPs are intentional repository exceptions to the general model/archive ignore rules. Raw datasets remain at their official sources.

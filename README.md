@@ -6,6 +6,17 @@ EECE 490 project by Mira Faraj and Sarah Bayrakdar. The system combines land-cov
 
 Start with [the shared tutorial and completed run](shared_demo/README.md). The [executed notebook](shared_demo/EECE490_Shared_Setup_and_Demo_Executed.ipynb) shows both original INT8 models running on the same images. The [assets ZIP](shared_demo/EECE490_Shared_Assets.zip) includes the required model exports, two sample images and both component reports. Download it, then follow the notebook in Colab CPU. No training, calibration or private Drive access is needed. [Clean demo outputs](shared_demo/EECE490_Clean_Demo_Outputs.zip) preserve masks, predictions, overlays and model/image hashes. These qualitative outputs do not measure combined accuracy or combined benchmark latency.
 
+## Submission report and complete source packages
+
+The [merged Word report](reports/final/EECE490_Combined_Project_Report.docx) is the final written account. The older component PDFs inside `shared_demo/EECE490_Shared_Assets.zip` are retained as component references and predate the merged report and clean joint-run update.
+
+The shared demo is self-contained on GitHub. The extended standalone tutorials in the report use two source packages supplied separately with the submission:
+
+- `Mira_Land_Cover_Source.zip`: `source_code/demo/run_unet.py`, `requirements-demo.txt`, evaluation/PTQ helpers, original U-Net checkpoint and FP32/INT8 exports, SegFormer artifacts and experiment evidence.
+- `Sarah_Vehicle_Detection_Report_and_Run_Kit.zip`: final `vehicle.pt`, both original OpenVINO exports, prediction tutorial and original training/quantization record.
+
+Those full source packages are not committed to this repository. The report identifies when a command belongs to one of them. Use `shared_demo/` for the public CPU demonstration without those separate packages.
+
 ## Project components
 
 - **SatLens SegFormer-B0:** pretrained OpenEarthMap land-cover segmentation with overlap-tiled inference, GeoTIFF support, ONNX export, and static INT8 post-training quantization.
@@ -24,6 +35,8 @@ Absolute mIoUs from LoveDA and OpenEarthMap are not compared because their data,
 | SegFormer ONNX FP32 | OpenEarthMap | 56.14% | 14.34 MiB | 4546 ms | Accuracy preserved; 1.61x faster |
 | SegFormer ONNX INT8 | OpenEarthMap | 49.83% | 4.17 MiB | 4163 ms | 88.76% mIoU retained; 70.66% smaller |
 
+U-Net mIoU averages seven LoveDA classes. SegFormer mIoU in this table averages eight foreground OpenEarthMap classes.
+
 The preferred SegFormer deployment is ONNX FP32 because INT8 caused a 6.31-point mIoU loss. The CNN tolerated INT8 PTQ substantially better, losing 1.76 points while becoming about one quarter of its original size.
 
 ## Repository layout
@@ -31,14 +44,18 @@ The preferred SegFormer deployment is ONNX FP32 because INT8 caused a 6.31-point
 ```text
 assets/                 Small reproducible sample input
 configs/                SegFormer evaluation/deployment configuration
-docs/                   Research notes, plans, run instructions, and artifact manifest
+docs/                   Run instructions, artifact manifest and labelled historical log
 figures/                Selected report-ready qualitative examples
 notebooks/
   cnn_loveda/           CNN training, analysis, and PTQ notebooks
   comparison/           Final CNN-versus-SegFormer deployment comparison
   segformer/            Executed full SegFormer deployment notebook
   vehicle/              VEDAI vehicle-detection notebook
+shared_demo/            Runnable and executed shared INT8 tutorial, models and clean outputs
 reports/
+  cnn_loveda/           Training, error-analysis and locked-test evidence
+  vehicle/              Matched vehicle export results
+  final/                Final combined Word report with tutorials
   comparison/           Final cross-model CSV/JSON/Markdown/SVG package
   segformer/             Checkpoint evidence and Phase 3 evaluation
 scripts/                 Reproducible download, export, evaluation, and notebook builders
@@ -82,3 +99,7 @@ The numbered CNN notebooks are separate experiment stages, not duplicate version
 | `comparison/05_Final_CNN_PTQ_and_SegFormer_Comparison.ipynb` | Presentation-ready cross-model summary | Final comparison |
 | `segformer/final_deployment_colab.ipynb` | Completed 269-image SegFormer evaluation | Final SegFormer evidence |
 | `segformer/final_deployment_colab_template.ipynb` | Clean rerunnable SegFormer template | Reproducibility only |
+
+## Third-party sources
+
+See [NOTICE.md](NOTICE.md) for dataset attribution and upstream model/software license references. Historical development notes are labelled under `docs/historical/`.

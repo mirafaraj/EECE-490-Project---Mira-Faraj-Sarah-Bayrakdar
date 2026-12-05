@@ -1,3 +1,9 @@
+# Historical working log
+
+This file records project development, including preliminary runs and plans that later changed. It is retained as history. For final methods and results, use the merged submission report, reports/cnn_loveda/int8_ptq_v1/, reports/segformer/deployment_full/, reports/vehicle/int8_ptq/ and shared_demo/.
+
+---
+
 # Land-cover report log
 
 ## Completed: preliminary baseline
